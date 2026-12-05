@@ -29,7 +29,6 @@ def tl(items):
         out += f'<li><div class="when">{e(j["when"])}</div><h3>{e(j["title"])}</h3><div class="org">{e(j["org"])}</div>' + (f'<ul>{b}</ul>' if b else '') + '</li>'
     return out
 H = home
-stats = ''.join(f'<div class="stat"><b><i data-count="{int(s["number"])}">{int(s["number"])}</i></b><span>{e(s["label"])}</span></div>' for s in H['stats'])
 ndt_img = img(cert['items'][0]['image']) if cert['items'] else ''
 home_html = f'''
 <section class="hero"><div class="wrap hero-grid"><div>
@@ -38,7 +37,7 @@ home_html = f'''
 <p class="lede">{e(H['lede'])}</p>
 <a class="btn pri" href="#contact">Contact</a><a class="btn sec" href="surveys.html">Survey scope</a></div>
 <div class="portrait"><img src="headshot.jpg" alt="Mohamed Salah, marine surveyor"></div></div></section>
-<section class="stats"><div class="wrap stats-grid">{stats}</div></section>
+<section class="stats"><div class="wrap"><p class="banner">{e(H['banner'])}</p></div></section>
 <section class="light2"><div class="wrap"><div class="sec-head rv"><span class="eyebrow">Scope</span><h2>{e(H['scope_title'])}</h2><p class="lede">{e(H['scope_lede'])}</p></div>
 {cards(surv['surveys'])}<p class="rv" style="margin-top:36px"><a class="link" href="surveys.html">Full survey scope</a></p></div></section>
 <section class="dark"><div class="wrap split"><div class="rv"><span class="eyebrow">Qualification</span><h2>{e(H['ndt_title'])}</h2><p class="lede" style="margin:22px 0 28px">{e(H['ndt_text'])}</p><a class="link" href="certificates.html">Certificate index</a></div>

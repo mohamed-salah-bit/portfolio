@@ -30,12 +30,7 @@ collections:
           - {label: Headline line 1, name: title_line1, widget: string}
           - {label: Headline line 2 (orange), name: title_line2, widget: string}
           - {label: Intro sentence, name: lede, widget: text}
-          - label: Numbers strip
-            name: stats
-            widget: list
-            fields:
-              - {label: Number, name: number, widget: number, value_type: int}
-              - {label: Label, name: label, widget: string}
+          - {label: Banner sentence under the headline, name: banner, widget: string}
           - {label: Survey scope heading, name: scope_title, widget: string}
           - {label: Survey scope text, name: scope_lede, widget: text}
           - {label: NDT heading, name: ndt_title, widget: string}

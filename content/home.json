@@ -3,25 +3,7 @@
   "eyebrow": "Marine surveyor · ASNT NDT Level I",
   "title_line1": "Every figure measured.",
   "title_line2": "Every finding documented.",
-  "lede": "Draft, bunker, cargo, cargo damage, P&I and condition surveys in Port Said and Damietta, Egypt.",
-  "stats": [
-    {
-      "number": 6,
-      "label": "Survey types carried out"
-    },
-    {
-      "number": 5,
-      "label": "NDT methods certified: VT, PT, MT, UT, RT"
-    },
-    {
-      "number": 2,
-      "label": "Ports attended: Port Said and Damietta"
-    },
-    {
-      "number": 2,
-      "label": "Working languages: Arabic (native), English (professional)"
-    }
-  ],
+  "lede": "Draft, bunker, cargo, cargo damage, P&I and condition surveys at ports across Egypt.",
   "scope_title": "Six survey types, one reporting standard",
   "scope_lede": "Each job ends with a written report. Readings, times and observations are logged as they are taken.",
   "ndt_title": "NDT Level I in five methods",
@@ -55,5 +37,6 @@
   "email": "salah.tech606@outlook.com",
   "linkedin": "https://linkedin.com/in/mohamed-salah2026",
   "footer_left": "© 2026 Mohamed Salah. Marine surveyor, Port Said, Egypt.",
-  "footer_right": "Vessel and client names are withheld."
+  "footer_right": "Vessel and client names are withheld.",
+  "banner": "All survey types. Attendance at every Egyptian port."
 }
