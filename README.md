@@ -1,6 +1,4 @@
-# Mohamed Salah, marine surveyor: portfolio site
 
-Static site. Content lives in `content/*.json`, images in `static/uploads/`.
-`python3 build.py` writes the site to `dist/` (no packages needed).
-The `/admin` page (Decap CMS) edits these files without code.
-Host: any static host. Build command `python3 build.py`, output folder `dist`.
+## Editor (/admin)
+Decap CMS edits the JSON files in content/ and uploads images to static/uploads/. Each save is a commit to main, and Cloudflare Pages rebuilds the site.
+Sign-in uses a GitHub OAuth app through functions/api/auth.js and callback.js. Cloudflare Pages needs two environment variables: GITHUB_CLIENT_ID and GITHUB_CLIENT_SECRET.

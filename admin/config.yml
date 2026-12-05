@@ -1,0 +1,161 @@
+backend:
+  name: github
+  repo: mohamed-salah-bit/portfolio
+  branch: main
+  base_url: https://mohamed-salah-marine.pages.dev
+  auth_endpoint: api/auth
+  commit_messages:
+    create: "Content: add {{collection}} {{slug}}"
+    update: "Content: update {{collection}}"
+    delete: "Content: delete {{collection}} {{slug}}"
+    uploadMedia: "Content: upload {{path}}"
+    deleteMedia: "Content: delete {{path}}"
+site_url: https://mohamed-salah-marine.pages.dev
+display_url: https://mohamed-salah-marine.pages.dev
+publish_mode: simple
+media_folder: static/uploads
+public_folder: /uploads
+locale: en
+
+collections:
+  - name: pages
+    label: Pages
+    files:
+      - name: home
+        label: Home page and contact
+        file: content/home.json
+        fields:
+          - {label: Browser tab title, name: page_title, widget: string}
+          - {label: Small line above the headline, name: eyebrow, widget: string}
+          - {label: Headline line 1, name: title_line1, widget: string}
+          - {label: Headline line 2 (orange), name: title_line2, widget: string}
+          - {label: Intro sentence, name: lede, widget: text}
+          - label: Numbers strip
+            name: stats
+            widget: list
+            fields:
+              - {label: Number, name: number, widget: number, value_type: int}
+              - {label: Label, name: label, widget: string}
+          - {label: Survey scope heading, name: scope_title, widget: string}
+          - {label: Survey scope text, name: scope_lede, widget: text}
+          - {label: NDT heading, name: ndt_title, widget: string}
+          - {label: NDT text, name: ndt_text, widget: text}
+          - {label: Method heading, name: method_title, widget: string}
+          - {label: Method intro, name: method_lede, widget: text}
+          - label: Method steps
+            name: method_steps
+            widget: list
+            fields:
+              - {label: Step title, name: title, widget: string}
+              - {label: Step text, name: text, widget: text}
+          - {label: Contact heading, name: contact_title, widget: string}
+          - {label: Contact text, name: contact_text, widget: text}
+          - {label: Contact email, name: email, widget: string}
+          - {label: LinkedIn address, name: linkedin, widget: string}
+          - {label: Footer left, name: footer_left, widget: string}
+          - {label: Footer right, name: footer_right, widget: string}
+      - name: surveys
+        label: Surveys page
+        file: content/surveys.json
+        fields:
+          - {label: Browser tab title, name: page_title, widget: string}
+          - {label: Page heading, name: title, widget: string}
+          - {label: Intro, name: lede, widget: text}
+          - label: Survey types
+            name: surveys
+            widget: list
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Text, name: text, widget: text}
+          - {label: Reporting heading, name: reporting_title, widget: string}
+          - {label: Reporting intro, name: reporting_lede, widget: text}
+          - label: Reporting steps
+            name: steps
+            widget: list
+            fields:
+              - {label: Title, name: title, widget: string}
+              - {label: Text, name: text, widget: text}
+          - {label: NDT heading, name: ndt_title, widget: string}
+          - {label: NDT intro, name: ndt_lede, widget: text}
+      - name: record
+        label: Record page
+        file: content/record.json
+        fields:
+          - {label: Browser tab title, name: page_title, widget: string}
+          - {label: Page heading, name: title, widget: string}
+          - {label: Intro, name: lede, widget: text}
+          - label: Experience
+            name: experience
+            widget: list
+            fields:
+              - {label: When, name: when, widget: string}
+              - {label: Job title, name: title, widget: string}
+              - {label: Organisation, name: org, widget: string}
+              - {label: Bullets, name: bullets, widget: list, field: {label: Bullet, name: b, widget: text}}
+          - label: Training
+            name: training
+            widget: list
+            fields:
+              - {label: When, name: when, widget: string}
+              - {label: Title, name: title, widget: string}
+              - {label: Organisation, name: org, widget: string}
+              - {label: Bullets, name: bullets, widget: list, field: {label: Bullet, name: b, widget: text}}
+          - label: Education
+            name: education
+            widget: list
+            fields:
+              - {label: When, name: when, widget: string}
+              - {label: Title, name: title, widget: string}
+              - {label: Organisation, name: org, widget: string}
+              - {label: Bullets, name: bullets, widget: list, field: {label: Bullet, name: b, widget: text}}
+          - label: Skills
+            name: skills
+            widget: list
+            fields:
+              - {label: Group name, name: group, widget: string}
+              - {label: Skills, name: chips, widget: list, field: {label: Skill, name: c, widget: string}}
+      - name: fieldwork
+        label: Fieldwork photos
+        file: content/fieldwork.json
+        fields:
+          - {label: Browser tab title, name: page_title, widget: string}
+          - {label: Page heading, name: title, widget: string}
+          - {label: Intro, name: lede, widget: text}
+          - label: Categories (do not change ids)
+            name: categories
+            widget: list
+            fields:
+              - {label: Id, name: id, widget: string}
+              - {label: Name shown, name: name, widget: string}
+          - label: Photos (add, delete, drag to reorder)
+            name: photos
+            widget: list
+            summary: "{{fields.title}} ({{fields.category}})"
+            fields:
+              - {label: Photo, name: image, widget: image}
+              - label: Category
+                name: category
+                widget: select
+                options:
+                  - {label: Draft surveys, value: draft}
+                  - {label: Bunker and fuel, value: bunker}
+                  - {label: Cargo and holds, value: cargo}
+                  - {label: Damage and container, value: damage}
+                  - {label: Condition surveys, value: condition}
+              - {label: Title, name: title, widget: string}
+              - {label: Caption, name: caption, widget: string}
+      - name: certificates
+        label: Certificates page
+        file: content/certificates.json
+        fields:
+          - {label: Browser tab title, name: page_title, widget: string}
+          - {label: Page heading, name: title, widget: string}
+          - {label: Intro, name: lede, widget: text}
+          - label: Certificates (add, delete, drag to reorder)
+            name: items
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {label: Certificate image (cover personal numbers first), name: image, widget: image}
+              - {label: Title, name: title, widget: string}
+              - {label: Description, name: description, widget: text}
