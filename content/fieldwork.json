@@ -1,0 +1,107 @@
+{
+  "page_title": "Fieldwork | Mohamed Salah",
+  "title": "Photographs from survey attendances",
+  "lede": "Vessel names, identification numbers and client details are not shown. Photographs are grouped by survey type.",
+  "categories": [
+    {
+      "id": "draft",
+      "name": "Draft surveys"
+    },
+    {
+      "id": "bunker",
+      "name": "Bunker and fuel"
+    },
+    {
+      "id": "cargo",
+      "name": "Cargo and holds"
+    },
+    {
+      "id": "damage",
+      "name": "Damage and container"
+    },
+    {
+      "id": "condition",
+      "name": "Condition surveys"
+    }
+  ],
+  "photos": [
+    {
+      "category": "draft",
+      "image": "/uploads/gallery/draft-marks-1.jpg",
+      "title": "Draft mark reading",
+      "caption": "Waterline read against the marks, midship."
+    },
+    {
+      "category": "draft",
+      "image": "/uploads/gallery/draft-marks-2.jpg",
+      "title": "Draft marks, forward",
+      "caption": "Marks read as part of the trim calculation."
+    },
+    {
+      "category": "bunker",
+      "image": "/uploads/gallery/sounding.jpg",
+      "title": "Tank sounding",
+      "caption": "Sounding tape lowered in the sounding pipe."
+    },
+    {
+      "category": "bunker",
+      "image": "/uploads/gallery/sounding-rule.jpg",
+      "title": "Sounding rule with bob",
+      "caption": "Product cut read on the rule."
+    },
+    {
+      "category": "bunker",
+      "image": "/uploads/gallery/temperature.jpg",
+      "title": "Fuel temperature",
+      "caption": "Infrared reading at the tank, for the VCF."
+    },
+    {
+      "category": "cargo",
+      "image": "/uploads/gallery/hold.jpg",
+      "title": "Hold, cargo being loaded",
+      "caption": "Hold condition and loading attendance."
+    },
+    {
+      "category": "cargo",
+      "image": "/uploads/gallery/sampling.jpg",
+      "title": "Bulk cargo sampling",
+      "caption": "Sample taken from the cargo stream."
+    },
+    {
+      "category": "cargo",
+      "image": "/uploads/gallery/measuring.jpg",
+      "title": "Cargo size check",
+      "caption": "Piece size measured on the pile."
+    },
+    {
+      "category": "cargo",
+      "image": "/uploads/gallery/bags.jpg",
+      "title": "Bagged cargo stowage",
+      "caption": "Stowage in the hold during loading."
+    },
+    {
+      "category": "damage",
+      "image": "/uploads/gallery/container.jpg",
+      "title": "Container side panel",
+      "caption": "Panel deformation along the length."
+    },
+    {
+      "category": "damage",
+      "image": "/uploads/gallery/container-corner.jpg",
+      "title": "Container corner",
+      "caption": "Damaged corner post and panel, close-up."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/engine-room.jpg",
+      "title": "Engine room",
+      "caption": "General condition, main engine level."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/tank-gauge.jpg",
+      "title": "Tank level gauge",
+      "caption": "Level indicator read against the scale."
+    }
+  ]
+}

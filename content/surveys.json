@@ -1,0 +1,57 @@
+{
+  "page_title": "Survey scope | Mohamed Salah",
+  "title": "What is surveyed, and how it is reported",
+  "lede": "Six survey types, each with its method and the figures that go into the report.",
+  "surveys": [
+    {
+      "title": "Draft survey",
+      "text": "Forward, midship and aft drafts read at the marks. Ballast, fresh water and bunker tanks sounded. Trim and list corrections and density correction applied, displacement taken from the hydrostatic tables, cargo quantity by difference."
+    },
+    {
+      "title": "Bunker survey",
+      "text": "Tank sounding and ullage, temperature and density recorded. VCF and WCF applied and quantity worked from the tank tables. Samples drawn and sealed as part of the survey."
+    },
+    {
+      "title": "Cargo survey",
+      "text": "Hatch and hold inspection before loading. Attendance at loading and discharge, tally, and cargo samples drawn and sealed as part of the survey."
+    },
+    {
+      "title": "Cargo damage survey",
+      "text": "Damage described and measured, then photographed. Extent and probable cause stated in a factual report."
+    },
+    {
+      "title": "P&I attendance",
+      "text": "Records, statements and photographic evidence collected on board and reported in neutral terms."
+    },
+    {
+      "title": "Condition survey",
+      "text": "On-hire and off-hire condition of the vessel and bunkers at delivery and redelivery. Container damage inspection."
+    }
+  ],
+  "reporting_title": "From readings to report",
+  "reporting_lede": "Reports state what was measured, how, and by whom. Photographs support the findings and are not used in place of them.",
+  "steps": [
+    {
+      "title": "Prepare",
+      "text": "Read the instructions. Confirm ETA and access with the agent."
+    },
+    {
+      "title": "Attend",
+      "text": "Safety briefing, then inspection with the master and crew."
+    },
+    {
+      "title": "Record",
+      "text": "Readings, times and observations logged on the spot."
+    },
+    {
+      "title": "Calculate",
+      "text": "Figures checked against tank tables and hydrostatics."
+    },
+    {
+      "title": "Report",
+      "text": "Factual report issued with the supporting evidence."
+    }
+  ],
+  "ndt_title": "ASNT Level I: VT, PT, MT, UT, RT",
+  "ndt_lede": "Applied to weld inspection during training, with a written report for each method. Certificate No. 3237/2024."
+}

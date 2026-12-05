@@ -1,0 +1,59 @@
+{
+  "page_title": "Mohamed Salah | Marine Surveyor",
+  "eyebrow": "Marine surveyor · ASNT NDT Level I",
+  "title_line1": "Every figure measured.",
+  "title_line2": "Every finding documented.",
+  "lede": "Draft, bunker, cargo, cargo damage, P&I and condition surveys in Port Said and Damietta, Egypt.",
+  "stats": [
+    {
+      "number": 6,
+      "label": "Survey types carried out"
+    },
+    {
+      "number": 5,
+      "label": "NDT methods certified: VT, PT, MT, UT, RT"
+    },
+    {
+      "number": 2,
+      "label": "Ports attended: Port Said and Damietta"
+    },
+    {
+      "number": 2,
+      "label": "Working languages: Arabic (native), English (professional)"
+    }
+  ],
+  "scope_title": "Six survey types, one reporting standard",
+  "scope_lede": "Each job ends with a written report. Readings, times and observations are logged as they are taken.",
+  "ndt_title": "NDT Level I in five methods",
+  "ndt_text": "Visual, penetrant, magnetic particle, ultrasonic and radiographic testing. Certificate No. 3237/2024, KIT for Engineering Innovation, under ASNT recommended practice SNT-TC-1A.",
+  "method_title": "How a job is run",
+  "method_lede": "The same five steps on every attendance, whatever the survey type.",
+  "method_steps": [
+    {
+      "title": "Prepare",
+      "text": "Read the instructions. Confirm ETA and access with the agent."
+    },
+    {
+      "title": "Attend",
+      "text": "Safety briefing, then inspection with the master and crew."
+    },
+    {
+      "title": "Record",
+      "text": "Readings, times and observations logged on the spot."
+    },
+    {
+      "title": "Calculate",
+      "text": "Figures checked against tank tables and hydrostatics."
+    },
+    {
+      "title": "Report",
+      "text": "Factual report issued with the supporting evidence."
+    }
+  ],
+  "contact_title": "Available for marine surveyor and inspector positions.",
+  "contact_text": "Based in Port Said. Able to relocate and start at short notice. CV and certificate originals on request.",
+  "email": "salah.tech606@outlook.com",
+  "linkedin": "https://linkedin.com/in/mohamed-salah2026",
+  "footer_left": "© 2026 Mohamed Salah. Marine surveyor, Port Said, Egypt.",
+  "footer_right": "Vessel and client names are withheld."
+}

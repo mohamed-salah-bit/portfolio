@@ -1,0 +1,27 @@
+{
+  "page_title": "Certificates | Mohamed Salah",
+  "title": "Certificates and training records",
+  "lede": "Four records. Personal identifiers are covered. Originals available on request.",
+  "items": [
+    {
+      "title": "NDT Level I: VT, PT, MT, UT, RT",
+      "image": "/uploads/certificates/ndt.jpg",
+      "description": "KIT for Engineering Innovation, under ASNT SNT-TC-1A. Certificate No. 3237/2024."
+    },
+    {
+      "title": "Marine Engine Room Simulator",
+      "image": "/uploads/certificates/simulator.jpg",
+      "description": "Computer-based training. Smart Systems / UNITEST. 28 Nov 2024."
+    },
+    {
+      "title": "Cargo handling training",
+      "image": "/uploads/certificates/cargo-handling-training.jpg",
+      "description": "Port Said Container and Cargo Handling Co. Container sector. 1 Aug to 11 Sep 2025."
+    },
+    {
+      "title": "Marine engineering summer training",
+      "image": "/uploads/certificates/suez-canal-training.jpg",
+      "description": "Suez Canal Authority. Supervisor evaluation 42.5 / 50. Jul 2023."
+    }
+  ]
+}

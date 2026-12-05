@@ -1,0 +1,119 @@
+{
+  "page_title": "Record | Mohamed Salah",
+  "title": "Experience, training and education",
+  "lede": "Marine surveyor since August 2026. Earlier roles in water utilities, with training placements in cargo handling, NDT and marine engineering.",
+  "experience": [
+    {
+      "when": "Aug 2026 to present",
+      "title": "Marine Surveyor and Operations Supervisor",
+      "org": "Marine surveying company, Port Said",
+      "bullets": [
+        "Draft surveys: trim, displacement and cargo quantity from drafts and soundings.",
+        "Bunker condition surveys: quantity from soundings, with temperature and density corrections.",
+        "Cargo and cargo damage surveys of hulls, holds and tanks. Defects recorded with measurements.",
+        "P&I support: records, statements and photographic evidence, issued as factual reports.",
+        "Liaison with masters, crews, terminals, agents and charterers."
+      ]
+    },
+    {
+      "when": "Feb to Aug 2026",
+      "title": "Field Operator, Water and Wastewater Facilities",
+      "org": "Canal Company for Water and Wastewater, Port Said",
+      "bullets": [
+        "Operated lift stations and monitored automated control panels.",
+        "Daily inspection of centrifugal pumps up to 750 kW for seal, valve and bearing wear.",
+        "Confined-space entry with H2S and O2 gas testing, and LOTO. Led shift handovers."
+      ]
+    }
+  ],
+  "training": [
+    {
+      "when": "Aug to Sep 2025",
+      "title": "Cargo Handling Trainee",
+      "org": "Port Said Container and Cargo Handling Co.",
+      "bullets": [
+        "Equipment operations and safety coordination in active quayside zones."
+      ]
+    },
+    {
+      "when": "Jun to Jul 2024",
+      "title": "NDT Inspector Trainee",
+      "org": "KIT for Engineering Innovation",
+      "bullets": [
+        "VT, MT, PT, UT and RT on welds, with an inspection report per method."
+      ]
+    },
+    {
+      "when": "Jun to Jul 2023",
+      "title": "Marine Engineering Summer Intern",
+      "org": "Suez Canal Authority",
+      "bullets": [
+        "Engine room operations support. P&ID drawing reading."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "when": "2022 to 2026",
+      "title": "B.Tech, Ship Operation and Maintenance",
+      "org": "East Port Said University of Technology",
+      "bullets": [
+        "Very Good with honours, 82.48%. First cohort of the program.",
+        "Graduation project, rated Excellent: biogas production from ship waste by anaerobic digestion for marine engines."
+      ]
+    },
+    {
+      "when": "2022 to 2024",
+      "title": "Higher Technological Diploma, Ship Maintenance and Operations",
+      "org": "East Port Said University of Technology",
+      "bullets": []
+    },
+    {
+      "when": "2017 to 2022",
+      "title": "High Diploma in Petrochemicals",
+      "org": "Port Said High Industrial School",
+      "bullets": []
+    }
+  ],
+  "skills": [
+    {
+      "group": "Surveying",
+      "chips": [
+        "Draft",
+        "Bunker",
+        "Cargo",
+        "Cargo damage",
+        "Hull and structure"
+      ]
+    },
+    {
+      "group": "Vessel operations",
+      "chips": [
+        "Ballast and trim",
+        "Sounding and ullage",
+        "Fuel transfer",
+        "Stability"
+      ]
+    },
+    {
+      "group": "Safety",
+      "chips": [
+        "MARPOL",
+        "LOTO",
+        "Confined space",
+        "Gas detection",
+        "Fire safety"
+      ]
+    },
+    {
+      "group": "Tools and languages",
+      "chips": [
+        "Excel and Office",
+        "AutoCAD",
+        "Engine room simulator",
+        "Arabic, native",
+        "English, professional"
+      ]
+    }
+  ]
+}
