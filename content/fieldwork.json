@@ -52,6 +52,18 @@
       "caption": "Infrared reading at the tank, for the VCF."
     },
     {
+      "category": "bunker",
+      "image": "/uploads/gallery/engine-room.jpg",
+      "title": "Engine room",
+      "caption": "General condition, main engine level."
+    },
+    {
+      "category": "bunker",
+      "image": "/uploads/gallery/tank-gauge.jpg",
+      "title": "Tank level gauge",
+      "caption": "Level indicator read against the scale."
+    },
+    {
       "category": "draft",
       "image": "/uploads/gallery/draft-marks-1.jpg",
       "title": "Draft mark reading",
@@ -164,18 +176,6 @@
       "image": "/uploads/gallery/sampling.jpg",
       "title": "Bulk cargo sampling",
       "caption": "Sample taken from the cargo stream."
-    },
-    {
-      "category": "bunker",
-      "image": "/uploads/gallery/engine-room.jpg",
-      "title": "Engine room",
-      "caption": "General condition, main engine level."
-    },
-    {
-      "category": "bunker",
-      "image": "/uploads/gallery/tank-gauge.jpg",
-      "title": "Tank level gauge",
-      "caption": "Level indicator read against the scale."
     }
   ]
 }
