@@ -132,11 +132,15 @@ collections:
                 name: category
                 widget: select
                 options:
-                  - {label: Draft surveys, value: draft}
-                  - {label: Bunker and fuel, value: bunker}
-                  - {label: Cargo and holds, value: cargo}
-                  - {label: Damage and container, value: damage}
-                  - {label: Condition surveys, value: condition}
+                  - {label: Break bulk, value: breakbulk}
+                  - {label: Bunker, value: bunker}
+                  - {label: Draft, value: draft}
+                  - {label: Containers, value: containers}
+                  - {label: Damage, value: damage}
+                  - {label: Hold inspection, value: hold}
+                  - {label: Cargo inspection, value: cargoinspect}
+                  - {label: Cargo sampling, value: sampling}
+                  - {label: Condition survey, value: condition}
               - {label: Title, name: title, widget: string}
               - {label: Caption, name: caption, widget: string}
       - name: certificates
