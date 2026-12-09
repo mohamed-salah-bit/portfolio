@@ -4,38 +4,48 @@
   "lede": "Vessel names, identification numbers and client details are not shown. Photographs are grouped by survey type.",
   "categories": [
     {
-      "id": "draft",
-      "name": "Draft surveys"
+      "id": "breakbulk",
+      "name": "Break bulk"
     },
     {
       "id": "bunker",
-      "name": "Bunker and fuel"
+      "name": "Bunker"
     },
     {
-      "id": "cargo",
-      "name": "Cargo and holds"
+      "id": "draft",
+      "name": "Draft"
+    },
+    {
+      "id": "containers",
+      "name": "Containers"
     },
     {
       "id": "damage",
-      "name": "Damage and container"
+      "name": "Damage"
+    },
+    {
+      "id": "hold",
+      "name": "Hold inspection"
+    },
+    {
+      "id": "cargoinspect",
+      "name": "Cargo inspection"
+    },
+    {
+      "id": "sampling",
+      "name": "Cargo sampling"
     },
     {
       "id": "condition",
-      "name": "Condition surveys"
+      "name": "Condition survey"
     }
   ],
   "photos": [
     {
-      "category": "draft",
-      "image": "/uploads/gallery/draft-marks-1.jpg",
-      "title": "Draft mark reading",
-      "caption": "Waterline read against the marks, midship."
-    },
-    {
-      "category": "draft",
-      "image": "/uploads/gallery/draft-marks-2.jpg",
-      "title": "Draft marks, forward",
-      "caption": "Marks read as part of the trim calculation."
+      "category": "breakbulk",
+      "image": "/uploads/gallery/bags.jpg",
+      "title": "Bagged cargo stowage",
+      "caption": "Stowage in the hold during loading."
     },
     {
       "category": "bunker",
@@ -56,97 +66,85 @@
       "caption": "Infrared reading at the tank, for the VCF."
     },
     {
-      "category": "cargo",
-      "image": "/uploads/gallery/hold.jpg",
-      "title": "Hold, cargo being loaded",
-      "caption": "Hold condition and loading attendance."
+      "category": "draft",
+      "image": "/uploads/gallery/draft-marks-1.jpg",
+      "title": "Draft mark reading",
+      "caption": "Waterline read against the marks, midship."
     },
     {
-      "category": "cargo",
-      "image": "/uploads/gallery/sampling.jpg",
-      "title": "Bulk cargo sampling",
-      "caption": "Sample taken from the cargo stream."
+      "category": "draft",
+      "image": "/uploads/gallery/draft-marks-2.jpg",
+      "title": "Draft marks, forward",
+      "caption": "Marks read as part of the trim calculation."
     },
     {
-      "category": "cargo",
-      "image": "/uploads/gallery/measuring.jpg",
-      "title": "Cargo size check",
-      "caption": "Piece size measured on the pile."
-    },
-    {
-      "category": "cargo",
-      "image": "/uploads/gallery/bags.jpg",
-      "title": "Bagged cargo stowage",
-      "caption": "Stowage in the hold during loading."
-    },
-    {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/1-loading-vessel-berth.jpg",
       "title": "Container vessel at berth",
       "caption": "Deck stack and shore cranes at the start of the attendance."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/2-loading-hold-prepared.jpg",
       "title": "Hold prepared for loading",
       "caption": "Tank top, cell guides and coaming checked before the first lift."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/3-loading-project-unit-lift.jpg",
       "title": "Project-cargo unit in the lift",
       "caption": "Unit lifted from the quay by gantry crane on the night shift."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/4-loading-project-units-stowed.jpg",
       "title": "Project-cargo units stowed",
       "caption": "Units landed, strapped and checked in the hold."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/5-loading-container-spreader.jpg",
       "title": "Container under the spreader",
       "caption": "Container landed on the spreader and lifted clear of the quay."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/6-loading-containers-in-hold.jpg",
       "title": "Containers stowed in the hold",
       "caption": "Loaded stack in the hold, lashing rods checked before closing up."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/7-loading-units-secured.jpg",
       "title": "Units secured at the coaming",
       "caption": "Wrapped units strapped down alongside the piping runs."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/8-loading-container-over-deck.jpg",
       "title": "Container over the deck",
       "caption": "Loaded container swung over the deck before landing."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/9-loading-deck-stack.jpg",
       "title": "Deck stack completed",
       "caption": "Top tier made fast, hatch covers between bays."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/10-loading-container-lifted.jpg",
       "title": "Container lifted for stowage",
       "caption": "40-foot unit lifted from the quay during the loading sequence."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/11-loading-top-tier.jpg",
       "title": "Crew working the top tier",
       "caption": "Top tier being made fast, hold open below."
     },
     {
-      "category": "cargo",
+      "category": "containers",
       "image": "/uploads/gallery/12-loading-hatch-cover.jpg",
       "title": "Hatch cover between holds",
       "caption": "Containers stowed either side of the hatch cover, terminal beyond."
@@ -162,6 +160,24 @@
       "image": "/uploads/gallery/container-corner.jpg",
       "title": "Container corner",
       "caption": "Damaged corner post and panel, close-up."
+    },
+    {
+      "category": "hold",
+      "image": "/uploads/gallery/hold.jpg",
+      "title": "Hold, cargo being loaded",
+      "caption": "Hold condition and loading attendance."
+    },
+    {
+      "category": "cargoinspect",
+      "image": "/uploads/gallery/measuring.jpg",
+      "title": "Cargo size check",
+      "caption": "Piece size measured on the pile."
+    },
+    {
+      "category": "sampling",
+      "image": "/uploads/gallery/sampling.jpg",
+      "title": "Bulk cargo sampling",
+      "caption": "Sample taken from the cargo stream."
     },
     {
       "category": "condition",
