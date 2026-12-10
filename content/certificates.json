@@ -1,7 +1,7 @@
 {
   "page_title": "Certificates | Mohamed Salah",
   "title": "Certificates and training records",
-  "lede": "Four records. Personal identifiers are covered. Originals available on request.",
+  "lede": "Six records. Personal identifiers are covered. Originals available on request.",
   "items": [
     {
       "title": "NDT Level I: VT, PT, MT, UT, RT",
@@ -22,6 +22,16 @@
       "title": "Marine engineering summer training",
       "image": "/uploads/certificates/suez-canal-training.jpg",
       "description": "Suez Canal Authority. Supervisor evaluation 42.5 / 50. Jul 2023."
+    },
+    {
+      "title": "Basics of Fire Safety",
+      "image": "/uploads/certificates/uniathena-fire-safety.jpg",
+      "description": "UniAthena with Cambridge International Qualifications, UK. Course CR1329, Level 7. 8 May 2026. Record of learning 96 / 100."
+    },
+    {
+      "title": "Basics of Hazard Identification",
+      "image": "/uploads/certificates/uniathena-hazard-identification.jpg",
+      "description": "UniAthena with Cambridge International Qualifications, UK. Course CR1324, Level 7. 4 June 2026. Record of learning 80 / 100."
     }
   ]
 }
