@@ -1,0 +1,281 @@
+{
+  "page_title": "Fieldwork | Mohamed Salah",
+  "title": "Photographs from survey attendances",
+  "lede": "Vessel names, identification numbers and client details are not shown. Photographs are grouped by survey type.",
+  "categories": [
+    {
+      "id": "bunker",
+      "name": "Bunker"
+    },
+    {
+      "id": "draft",
+      "name": "Draft"
+    },
+    {
+      "id": "breakbulk",
+      "name": "Break bulk"
+    },
+    {
+      "id": "damage",
+      "name": "Damaged container inspection"
+    },
+    {
+      "id": "hold",
+      "name": "Hold inspection"
+    },
+    {
+      "id": "cargoinspect",
+      "name": "Cargo inspection"
+    },
+    {
+      "id": "sampling",
+      "name": "Cargo sampling"
+    },
+    {
+      "id": "condition",
+      "name": "Condition survey"
+    }
+  ],
+  "photos": [
+    {
+      "category": "bunker",
+      "image": "/uploads/gallery/sounding.jpg",
+      "title": "Tank sounding",
+      "caption": "Sounding tape lowered in the sounding pipe."
+    },
+    {
+      "category": "bunker",
+      "image": "/uploads/gallery/sounding-rule.jpg",
+      "title": "Sounding rule with bob",
+      "caption": "Product cut read on the rule."
+    },
+    {
+      "category": "bunker",
+      "image": "/uploads/gallery/temperature.jpg",
+      "title": "Fuel temperature",
+      "caption": "Infrared reading at the tank, for the VCF."
+    },
+    {
+      "category": "bunker",
+      "image": "/uploads/gallery/engine-room.jpg",
+      "title": "Engine room",
+      "caption": "General condition, main engine level."
+    },
+    {
+      "category": "bunker",
+      "image": "/uploads/gallery/tank-gauge.jpg",
+      "title": "Tank level gauge",
+      "caption": "Level indicator read against the scale."
+    },
+    {
+      "category": "draft",
+      "image": "/uploads/gallery/draft-marks-1.jpg",
+      "title": "Draft mark reading",
+      "caption": "Waterline read against the marks, midship."
+    },
+    {
+      "category": "draft",
+      "image": "/uploads/gallery/draft-marks-2.jpg",
+      "title": "Draft marks, forward",
+      "caption": "Marks read as part of the trim calculation."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/1-loading-vessel-berth.jpg",
+      "title": "Container vessel at berth",
+      "caption": "Deck stack and shore cranes at the start of the attendance."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/2-loading-hold-prepared.jpg",
+      "title": "Hold prepared for loading",
+      "caption": "Tank top, cell guides and coaming checked before the first lift."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/3-loading-project-unit-lift.jpg",
+      "title": "Project-cargo unit in the lift",
+      "caption": "Unit lifted from the quay by gantry crane on the night shift."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/4-loading-project-units-stowed.jpg",
+      "title": "Project-cargo units stowed",
+      "caption": "Units landed, strapped and checked in the hold."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/5-loading-container-spreader.jpg",
+      "title": "Container under the spreader",
+      "caption": "Container landed on the spreader and lifted clear of the quay."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/6-loading-containers-in-hold.jpg",
+      "title": "Containers stowed in the hold",
+      "caption": "Loaded stack in the hold, lashing rods checked before closing up."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/7-loading-units-secured.jpg",
+      "title": "Units secured at the coaming",
+      "caption": "Wrapped units strapped down alongside the piping runs."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/8-loading-container-over-deck.jpg",
+      "title": "Container over the deck",
+      "caption": "Loaded container swung over the deck before landing."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/9-loading-deck-stack.jpg",
+      "title": "Deck stack completed",
+      "caption": "Top tier made fast, hatch covers between bays."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/10-loading-container-lifted.jpg",
+      "title": "Container lifted for stowage",
+      "caption": "40-foot unit lifted from the quay during the loading sequence."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/11-loading-top-tier.jpg",
+      "title": "Crew working the top tier",
+      "caption": "Top tier being made fast, hold open below."
+    },
+    {
+      "category": "breakbulk",
+      "image": "/uploads/gallery/12-loading-hatch-cover.jpg",
+      "title": "Hatch cover between holds",
+      "caption": "Containers stowed either side of the hatch cover, terminal beyond."
+    },
+    {
+      "category": "damage",
+      "image": "/uploads/gallery/container.jpg",
+      "title": "Container side panel",
+      "caption": "Panel deformation along the length."
+    },
+    {
+      "category": "damage",
+      "image": "/uploads/gallery/container-corner.jpg",
+      "title": "Container corner",
+      "caption": "Damaged corner post and panel, close-up."
+    },
+    {
+      "category": "hold",
+      "image": "/uploads/gallery/hold.jpg",
+      "title": "Hold, cargo being loaded",
+      "caption": "Hold condition and loading attendance."
+    },
+    {
+      "category": "cargoinspect",
+      "image": "/uploads/gallery/measuring.jpg",
+      "title": "Cargo size check",
+      "caption": "Piece size measured on the pile."
+    },
+    {
+      "category": "sampling",
+      "image": "/uploads/gallery/sampling.jpg",
+      "title": "Bulk cargo sampling",
+      "caption": "Sample taken from the cargo stream."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-hold-tank-top.jpg",
+      "title": "Bulkhead",
+      "caption": "Bulkhead plating and framing checked from inside the hold."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-hold-frames-wide.jpg",
+      "title": "Bulkhead, close-up",
+      "caption": "Bulkhead framing and brackets checked for wastage."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-hold-side-frames.jpg",
+      "title": "Hold frames at the hopper",
+      "caption": "Lower side frames and hopper plating checked for deformation."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-hold-frames-close.jpg",
+      "title": "Hold frames, close-up",
+      "caption": "Individual frames and brackets checked for corrosion and wastage."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-hold-ladder.jpg",
+      "title": "Hold access ladder",
+      "caption": "Ladder, platform and guard rails checked for secure fixing."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-tank-top-plating.jpg",
+      "title": "Tank top plating",
+      "caption": "Tank top checked for buckling, indents and residue."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-tank-top-bulkhead.jpg",
+      "title": "Tank top and lower bulkhead",
+      "caption": "Full tank top and bulkhead, swept clean before loading."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-tank-top-corner.jpg",
+      "title": "Tank top, after end",
+      "caption": "Plating and bulkhead joint at the after end of the hold."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-hatch-coaming.jpg",
+      "title": "Hatch coaming",
+      "caption": "Coaming and hatch side plating inspected from inside the hold."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-hatch-coaming-edge.jpg",
+      "title": "Hatch coaming edge",
+      "caption": "Coaming edge and compression bar checked for condition."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-mooring-winch.jpg",
+      "title": "Mooring winch",
+      "caption": "Winch, drum and foundation bolts checked on deck."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-mooring-winch-rope.jpg",
+      "title": "Mooring winch, rope and chain",
+      "caption": "Winch drums, wire and chain stopper at the mooring station."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-mooring-bollards.jpg",
+      "title": "Mooring bollards",
+      "caption": "Bollards and deck plating checked for wastage and secure seating."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-anchor-cable.jpg",
+      "title": "Anchor cable and stopper",
+      "caption": "Cable links and chain stopper inspected at the hawse pipe."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-lifeboat.jpg",
+      "title": "Enclosed lifeboat",
+      "caption": "Lifeboat hull, markings and release arrangements checked."
+    },
+    {
+      "category": "condition",
+      "image": "/uploads/gallery/condition-liferaft.jpg",
+      "title": "Liferaft in its cradle",
+      "caption": "Liferaft container, lashings and launching arrangements checked."
+    }
+  ]
+}
