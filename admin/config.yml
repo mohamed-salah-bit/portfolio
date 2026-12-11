@@ -139,6 +139,7 @@ collections:
                   - {label: Hold inspection, value: hold}
                   - {label: Cargo inspection, value: cargoinspect}
                   - {label: Cargo sampling, value: sampling}
+                  - {label: Condition survey, value: condition}
               - {label: Title, name: title, widget: string}
               - {label: Caption, name: caption, widget: string}
       - name: certificates
